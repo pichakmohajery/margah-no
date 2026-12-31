@@ -171,7 +171,7 @@ header{
 /* تنظیمات موبایل */
 
 
-@media (max-width:600px){
+/* @media (max-width:600px){
 
      .top-menu ul{
 
@@ -190,4 +190,27 @@ header{
             }
       
 
-}      
+}       */
+@media (max-width:600px) {
+    .top-menu {
+        flex-direction: column; /* چیدمان عمودی برای منو در موبایل */
+        width: 100%;
+    }
+
+    .top-menu ul {
+        flex-direction: column; /* لیست منوها هم عمودی شود */
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .user-action {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    /* هر کلاسی که عرض ثابت دارد را در اینجا به 100% تغییر دهید */
+    .header, .main, .body, .about-us {
+        width: 100% !important;
+        max-width: 100%;
+    }
+}
