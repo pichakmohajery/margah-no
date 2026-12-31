@@ -127,7 +127,8 @@ header{
             margin: 0;
         }
         .top-menu{
-            width: 1200px;
+            width: 100%;
+            max-width: 1200px;
              /* width: min(100% - 24px, 1200px); */
             /* background-color: lightblue; */
             display: flex;
@@ -177,15 +178,13 @@ header{
                 flex-direction: column;
             }
             .header{
-              max-width:  max-content;
+              /* max-width:  max-content; */
                 background-color:rgb(246, 209, 178);
             }
-            .main{
-                max-width:  max-content;
+            .main,.body,.header{
+               width: 100%;
             }
-       .body{
-        max-width: max-content;
-       }    
+      
        
       
 
