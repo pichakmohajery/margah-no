@@ -64,9 +64,9 @@ header{
     .about-us{
     width: 90%;
 } 
- .body{
+ /* .body{
     max-width: 500px;
- }
+ } */
 }
  .bg-purple{
             background-color: purple;
