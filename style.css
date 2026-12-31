@@ -1,3 +1,20 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ----------------------------------------------- */
 body{
     text-align: center;
    
@@ -43,11 +60,14 @@ header{
     width: 75%;
 }
 
-/* @media(max-width:600px){
+@media(max-width:600px){
     .about-us{
     width: 90%;
-} */
-
+} 
+ .body{
+    max-width: 600px;
+ }
+}
  .bg-purple{
             background-color: purple;
         }
@@ -114,7 +134,8 @@ header{
             margin: 0;
         }
         .top-menu{
-            width: 1200px;
+            /* width: 1200px; */
+             width: min(100% - 24px, 1200px);
             /* background-color: lightblue; */
             display: flex;
             justify-content: space-between;
