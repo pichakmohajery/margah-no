@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ورود</title>
+
+    <style>
+        
+       .login-box{
+        max-width: 350px;
+        padding: 25px;
+        margin: 50px auto;
+        border-radius: 10px;
+        box-shadow: 0 0 10px gray;
+       }
+       h1{
+        font-size: 20px;
+        text-align: center;
+
+       }
+       .login-box img{
+        display: block;
+        margin: auto;
+       }
+       .login-box input{
+        width: 100%;
+        margin: 10px 0 20px;
+        padding: 10px;
+        border: 1px solid #b5cad1;
+        border-radius: 5px;
+        box-sizing: border-box;
+       }
+       .link{
+        font-size: 14px;
+        text-align: center;
+       }
+       .link a{
+        display: inline-block;
+        width: 90px;
+        color: #0087d2;
+        text-decoration: none;
+       }
+
+    </style>
+</head>
+<body>
+
+    
+    <div class="login-box">
+        <img src="./images/book-logo.jpg" alt="book logo">
+        <h1>ورود به سیستم</h1>
+        <form action="" method="post">
+            <label for="uname">نام کاربری</label>
+            <input type="text" name="uname" id="uname">
+
+            <label for="pass">کلمه عبور</label>
+            <input type="password" name="pass" id="pass">
+
+            <input type="submit" value="ورود">
+        </form>
+        <div class="link">
+            <a href="">فراموشی رمز</a>
+            <span>حساب کاربری ندارید؟</span>
+            <a href="">ثبت نام</a>
+        </div>
+    </div>
+
+</body>
+</html>
