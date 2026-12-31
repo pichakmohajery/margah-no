@@ -176,6 +176,7 @@ header{
 
                 display: flex;
                 flex-direction: column;
+                 width: 100%;
             }
             .header{
               /* max-width:  max-content; */
@@ -183,9 +184,9 @@ header{
             }
             .main,.body,.header{
                width: 100%;
-            }
+               max-width: 100%
       
-       
+            }
       
 
 }      
