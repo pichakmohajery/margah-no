@@ -1,5 +1,5 @@
 
-/* * {
+* {
   box-sizing: border-box;
 }
 
@@ -12,7 +12,7 @@ body {
 img {
   max-width: 100%;
   height: auto;
-} */
+}
 
 /* ----------------------------------------------- */
 body{
@@ -60,14 +60,7 @@ header{
     width: 75%;
 }
 
-@media(max-width:600px){
-    .about-us{
-    width: 90%;
-} 
- /* .body{
-    max-width: 500px;
- } */
-}
+
  .bg-purple{
             background-color: purple;
         }
@@ -161,6 +154,7 @@ header{
         .user-action{
             padding: 0 10px;
             display: flex;
+            justify-content: flex-end;
             align-items: center;
             gap: 40px;
         }
@@ -168,4 +162,31 @@ header{
         .top-menu a:hover{
             text-shadow: 2px 2px 2px rgb(206, 133, 133);
         }
-/* --------------------------------------------------------------------------------------------------------------------------------------- */
+
+       
+
+/* ---------------------------------------------------------------------------------------------------------------------------- */
+/* تنظیمات موبایل */
+
+
+@media (max-width:600px){
+
+     .top-menu ul{
+
+                display: flex;
+                flex-direction: column;
+            }
+            .header{
+              max-width:  max-content;
+                background-color:rgb(246, 209, 178);
+            }
+            .main{
+                max-width:  max-content;
+            }
+       .body{
+        max-width: max-content;
+       }    
+       
+      
+
+}      
