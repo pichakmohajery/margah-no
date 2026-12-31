@@ -182,15 +182,15 @@ header{
             .header{
               /* max-width:  max-content; */
                 background-color:rgb(246, 209, 178);
-            }
+            /* }
             .main,.body,.header{
                width: 100%;
                max-width: 100%
       
-            }
+            } */
       
 
-}       */
+  
 @media (max-width:600px) {
     .top-menu {
         flex-direction: column; /* چیدمان عمودی برای منو در موبایل */
