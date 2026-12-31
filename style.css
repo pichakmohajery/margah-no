@@ -209,8 +209,8 @@ header{
     }
 
     /* هر کلاسی که عرض ثابت دارد را در اینجا به 100% تغییر دهید */
-    .header, .main, .body, .about-us {
+    /* .header, .main, .body, .about-us {
         width: 100% !important;
         max-width: 100%;
-    }
+    } */
 }
