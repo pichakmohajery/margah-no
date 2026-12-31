@@ -39,15 +39,15 @@ header{
 
     text-align: justify;
 }
-/* .about-us{
+.about-us{
     width: 75%;
-} */
+}
 
-@media(max-width:600px){
+/* @media(max-width:600px){
     .about-us{
     width: 90%;
-}
-}
+} */
+
  .bg-purple{
             background-color: purple;
         }
